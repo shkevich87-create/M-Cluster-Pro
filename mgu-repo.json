@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "mclusterpro",
+      "kind": "app",
+      "path": "apps/mclusterpro",
+      "title": "M Cluster Pro",
+      "description": "M Setup Clean 6000 rpm. Experimental hot Sport switch for ID7. Based on idv7lol 0.2.38.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "requires": {
+        "cluster-render": "0.8.15",
+        "mgu-deploy": "0.8.27"
+      },
+      "build": {
+        "python": "kit/tools/build.py",
+        "args": [
+          "mclusterpro"
+        ],
+        "sdk": "oap-sdk",
+        "shared": [
+          "kit",
+          "oap-sdk"
+        ],
+        "output": "dist/mclusterpro@{version}.tgz",
+        "network": []
+      }
+    }
+  ]
+}
